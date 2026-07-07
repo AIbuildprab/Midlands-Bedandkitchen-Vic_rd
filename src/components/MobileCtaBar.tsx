@@ -27,10 +27,13 @@ export function MobileCtaBar() {
         href={whatsappUrl("Hi, I'd like a quote for a fitted kitchen or bedroom.")}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="WhatsApp us for a quick quote"
       >
         <span className="mcb-icon-wrap" aria-hidden="true">
           <WhatsAppIcon />
+        </span>
+        <span className="mcb-text">
+          <span className="mcb-label">WhatsApp</span>
+          <span className="mcb-detail">Quick quote</span>
         </span>
       </a>
     </div>

@@ -92,9 +92,9 @@ export function Nav() {
               target="_blank"
               rel="noopener noreferrer"
               onClick={closeMenu}
-              aria-label="WhatsApp us"
             >
               <WhatsAppIcon />
+              WhatsApp
             </a>
           </div>
         </div>
