@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { LogoWordmark } from "./LogoWordmark";
 
 const navLinks = [
   { href: "#kitchens", label: "Fitted Kitchens" },
@@ -18,7 +19,9 @@ export function Nav() {
   return (
     <>
       <nav className="stuck">
-        <div className="logo">Midlands Bedrooms & Kitchens</div>
+        <a className="logo" href="/" aria-label="Midlands Bedrooms and Kitchens">
+          <LogoWordmark priority />
+        </a>
         <ul>
           {navLinks.map((link) => (
             <li key={link.href}>
