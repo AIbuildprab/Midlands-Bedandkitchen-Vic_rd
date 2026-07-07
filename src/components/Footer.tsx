@@ -1,12 +1,13 @@
+import Link from "next/link";
 import { ADDRESS_LINE, HOURS_SHORT, MAP_URL, PHONE_DISPLAY, PHONE_E164 } from "@/lib/site-contact";
 import { LogoWordmark } from "./LogoWordmark";
 
 export function Footer() {
   return (
     <footer>
-      <a className="footer-brand logo" href="/" aria-label="Midlands Bedrooms and Kitchens">
+      <Link className="footer-brand logo" href="/" aria-label="Midlands Bedrooms and Kitchens">
         <LogoWordmark iconSize={64} />
-      </a>
+      </Link>
       <div>
         Bespoke fitted kitchens, bedrooms, and joinery — made to measure and
         professionally installed.

@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useState } from "react";
 import { whatsappUrl } from "@/lib/gallery-data";
 import { PHONE_E164 } from "@/lib/site-contact";
@@ -31,9 +32,9 @@ export function Nav() {
   return (
     <header className={`site-header${menuOpen ? " is-open" : ""}`}>
       <nav className="site-nav">
-        <a className="logo" href="/" aria-label="Midlands Bedrooms and Kitchens">
+        <Link className="logo" href="/" aria-label="Midlands Bedrooms and Kitchens">
           <LogoWordmark priority />
-        </a>
+        </Link>
         <ul className="desktop-nav">
           {navLinks.map((link) => (
             <li key={link.href}>
