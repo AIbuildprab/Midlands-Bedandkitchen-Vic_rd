@@ -23,7 +23,7 @@ export function Kitchens() {
             <div className="feature">Integrated ovens, hobs & extraction</div>
             <div
               className="feature"
-              style={{ borderLeftColor: "var(--brand-hover)" }}
+              style={{ borderLeftColor: "var(--brand-accent)" }}
             >
               Custom glass splashback colours
             </div>
