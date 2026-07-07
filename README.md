@@ -22,10 +22,19 @@ Open [http://localhost:3000](http://localhost:3000).
 
 ## Project structure
 
-- `app/` — Next.js App Router pages and global styles
-- `components/` — Page sections and interactive UI (including catalog browsers)
-- `lib/` — Gallery items, catalog data, and WhatsApp helpers
-- `_legacy/` — Latest static HTML/CSS/JS from master (archived reference)
+```
+├── public/          # Static assets (images, favicons, etc.)
+├── scripts/         # Build and utility scripts
+│   └── legacy/      # Archived static HTML/CSS/JS reference
+├── src/
+│   ├── app/         # Next.js App Router pages and global styles
+│   ├── components/  # Page sections and interactive UI
+│   └── lib/         # Gallery items, catalog data, and helpers
+├── .env.example     # Environment variable template
+├── next.config.ts
+├── package.json
+└── tsconfig.json
+```
 
 ## Stack
 
