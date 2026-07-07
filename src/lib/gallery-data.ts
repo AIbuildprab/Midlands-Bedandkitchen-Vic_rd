@@ -276,7 +276,9 @@ export const galleryItems: GalleryItem[] = [
   },
 ];
 
-export const WHATSAPP_PHONE = "447312094979";
+import { WHATSAPP_PHONE } from "./site-contact";
+
+export { WHATSAPP_PHONE };
 
 export function whatsappUrl(text: string) {
   return `https://api.whatsapp.com/send?phone=${WHATSAPP_PHONE}&text=${encodeURIComponent(text)}`;

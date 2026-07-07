@@ -8,7 +8,7 @@ export function TrustBar() {
         <strong>One team</strong>design to installation
       </div>
       <div>
-        <strong>Local</strong>West Bromwich workshop
+        <strong>Local</strong>Leicester workshop
       </div>
       <div>
         <strong>Free</strong>no-obligation quote

@@ -1,13 +1,11 @@
 import { QuoteForm } from "./QuoteForm";
-
-const areas = [
-  "West Bromwich",
-  "Birmingham",
-  "Dudley",
-  "Walsall",
-  "Wolverhampton",
-  "Solihull",
-];
+import {
+  ADDRESS_LINE,
+  MAP_EMBED_URL,
+  MAP_URL,
+  PHONE_DISPLAY,
+  PHONE_E164,
+} from "@/lib/site-contact";
 
 export function Contact() {
   return (
@@ -24,43 +22,37 @@ export function Contact() {
             <p>
               <strong>Phone</strong>
               <br />
-              <a href="tel:+447312094979">073 1209 4979</a>
-              <br />
-              <a href="tel:+447577443300">075 7744 3300</a>
+              <a href={`tel:${PHONE_E164}`}>{PHONE_DISPLAY}</a>
             </p>
             <p>
               <strong>Hours</strong>
               <br />
-              Mon–Sat, by appointment
+              Mon–Fri: 8 am – 5 pm
+              <br />
+              Sat–Sun: Closed
             </p>
             <p>
-              <strong>Registered office</strong>
+              <strong>Address</strong>
               <br />
-              149 Spon Lane, West Bromwich,
-              <br />
-              Birmingham, B70 6AS
+              <a
+                href={MAP_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {ADDRESS_LINE}
+              </a>
             </p>
-            <p>
-              <strong>Areas we cover</strong>
-            </p>
-            <div className="areas">
-              {areas.map((area) => (
-                <span key={area} className="area-tag">
-                  {area}
-                </span>
-              ))}
-            </div>
             <iframe
               className="map-embed"
-              title="Midlands Bedrooms and Kitchens — 149 Spon Lane, West Bromwich, B70 6AS"
-              src="https://www.google.com/maps?q=149+Spon+Lane,+West+Bromwich,+B70+6AS&output=embed"
+              title={`Midlands Bedrooms and Kitchens — ${ADDRESS_LINE}`}
+              src={MAP_EMBED_URL}
               allowFullScreen
               loading="lazy"
               referrerPolicy="strict-origin-when-cross-origin"
             />
           </div>
         </div>
-        <div>
+        <div className="contact-form-panel">
           <QuoteForm />
         </div>
       </div>

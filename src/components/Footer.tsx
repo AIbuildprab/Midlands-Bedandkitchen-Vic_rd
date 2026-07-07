@@ -1,3 +1,5 @@
+import { ADDRESS_LINE, HOURS_SHORT, MAP_URL, PHONE_DISPLAY, PHONE_E164 } from "@/lib/site-contact";
+
 export function Footer() {
   return (
     <footer>
@@ -14,13 +16,13 @@ export function Footer() {
         <a href="#contact">Contact</a>
       </div>
       <div>
-        Serving the West Midlands ·{" "}
-        <a href="tel:+447312094979">073 1209 4979</a> ·{" "}
-        <a href="tel:+447577443300">075 7744 3300</a>
+        <a href={`tel:${PHONE_E164}`}>{PHONE_DISPLAY}</a>
       </div>
       <div style={{ marginTop: "12px", opacity: 0.7 }}>
-        Registered office: 149 Spon Lane, West Bromwich, Birmingham, B70 6AS ·
-        By appointment · © 2026
+        <a href={MAP_URL} target="_blank" rel="noopener noreferrer">
+          {ADDRESS_LINE}
+        </a>{" "}
+        · {HOURS_SHORT} · © 2026
       </div>
     </footer>
   );

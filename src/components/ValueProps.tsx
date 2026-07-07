@@ -17,7 +17,7 @@ const valueProps = [
   {
     icon: "04",
     title: "Local expertise",
-    text: "Based in West Bromwich, serving Birmingham and the wider West Midlands.",
+    text: "Based in Leicester, with in-house design and installation.",
   },
 ];
 

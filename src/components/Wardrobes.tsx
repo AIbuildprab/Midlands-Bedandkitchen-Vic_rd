@@ -49,7 +49,7 @@ export function Wardrobes() {
         id="wardrobe-styles"
         breadcrumb={{ parent: "Wardrobes", current: "Styles" }}
         title="Browse wardrobe styles"
-        intro="Every style is made to measure by our West Midlands team — pick a starting point, then we tailor layout, finishes and internals to your room."
+        intro="Every style is made to measure in our workshop — pick a starting point, then we tailor layout, finishes and internals to your room."
       >
         <Catalog
           id="wardrobes"

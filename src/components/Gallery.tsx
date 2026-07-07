@@ -42,7 +42,7 @@ export function Gallery() {
       <div className="eyebrow">Recent work</div>
       <h2>A look at recent projects</h2>
       <p style={{ marginBottom: "8px" }}>
-        Real projects, fitted by our team across the West Midlands.
+        Real projects, fitted by our team.
       </p>
 
       <div

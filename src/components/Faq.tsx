@@ -12,7 +12,7 @@ const faqs = [
   {
     question: "Which areas do you cover?",
     answer:
-      "We're based in West Bromwich and cover Birmingham, Dudley, Walsall, Wolverhampton, Solihull, and the wider West Midlands. Get in touch and we'll confirm if we can reach you.",
+      "We're based in Leicester. Get in touch with your postcode and we'll let you know if we can help.",
   },
   {
     question: "Is there a guarantee on the work?",

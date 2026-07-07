@@ -1,11 +1,12 @@
 import Image from "next/image";
+import { PHONE_DISPLAY, PHONE_E164 } from "@/lib/site-contact";
 
 export function Hero() {
   return (
     <section className="hero hero-split">
       <div className="hero-copy">
         <span className="hero-badge">
-          West Midlands · Fitted furniture specialists
+          Leicester · Fitted furniture specialists
         </span>
         <h1>
           Bespoke fitted kitchens and bedrooms, made to measure and
@@ -13,7 +14,7 @@ export function Hero() {
         </h1>
         <p>
           Midlands Bedrooms and Kitchens designs, manufactures, and installs
-          custom kitchen and bedroom furniture across the West Midlands.
+          custom kitchen and bedroom furniture from our Leicester workshop.
           Precise joinery, quality materials, and a finish built around your
           home.
         </p>
@@ -26,7 +27,7 @@ export function Hero() {
           </a>
         </div>
         <p className="hero-phone">
-          or call <a href="tel:+447312094979">073 1209 4979</a>
+          or call <a href={`tel:${PHONE_E164}`}>{PHONE_DISPLAY}</a>
         </p>
       </div>
       <div className="photo bracketed">

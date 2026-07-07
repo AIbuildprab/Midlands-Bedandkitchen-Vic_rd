@@ -3,7 +3,7 @@ import Image from "next/image";
 const workshopPhotos = [
   {
     image: "/images/gmaps/workshop-storefront.jpg",
-    label: "Our West Bromwich workshop",
+    label: "Our Leicester workshop",
   },
   {
     image: "/images/gmaps/kitchen-grey-gloss-install.jpg",

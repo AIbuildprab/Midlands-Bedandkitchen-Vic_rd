@@ -1,15 +1,16 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import { MAP_URL, OPENING_HOURS_SCHEMA, PHONE_E164 } from "@/lib/site-contact";
 
 export const metadata: Metadata = {
   title:
-    "Midlands Bedrooms and Kitchens — Bespoke fitted kitchens and bedrooms, West Midlands",
+    "Midlands Bedrooms and Kitchens — Bespoke fitted kitchens and bedrooms, Leicester",
   description:
-    "Bespoke fitted kitchens, fitted bedrooms, and joinery installation across the West Midlands. Made-to-measure furniture, professionally installed. Free quotes.",
+    "Bespoke fitted kitchens, fitted bedrooms, and joinery installation in Leicester. Made-to-measure furniture, professionally installed. Free quotes.",
   openGraph: {
     title: "Midlands Bedrooms and Kitchens",
     description:
-      "Bespoke fitted kitchens and bedrooms, made to measure and professionally installed. Local West Midlands specialists — free design visit and quote.",
+      "Bespoke fitted kitchens and bedrooms, made to measure and professionally installed. Leicester specialists — free design visit and quote.",
     type: "website",
     locale: "en_GB",
     images: [
@@ -27,20 +28,18 @@ const structuredData = {
   "@context": "https://schema.org",
   "@type": "HomeAndConstructionBusiness",
   name: "Midlands Bedrooms and Kitchens",
-  telephone: "+447312094979",
-  areaServed: "West Midlands, UK",
+  telephone: PHONE_E164,
   description:
     "Manufacture of kitchen furniture, joinery installation, fitted bedrooms, fitted kitchens, custom storage, and home interior solutions.",
   address: {
     "@type": "PostalAddress",
-    streetAddress: "149 Spon Lane",
-    addressLocality: "West Bromwich",
-    addressRegion: "Birmingham",
-    postalCode: "B70 6AS",
+    streetAddress: "Victoria Rd E",
+    addressLocality: "Leicester",
+    postalCode: "LE5 0LG",
     addressCountry: "GB",
   },
-  hasMap: "https://maps.app.goo.gl/1scTpk1e9vDS8do59",
-  openingHours: "Mo-Sa 09:00-18:00",
+  hasMap: MAP_URL,
+  openingHours: OPENING_HOURS_SCHEMA,
   priceRange: "££",
   image: "/images/gmaps/workshop-storefront.jpg",
 };
