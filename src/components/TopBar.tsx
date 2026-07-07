@@ -4,11 +4,11 @@ export function TopBar() {
   return (
     <div className="topbar">
       <div className="topbar-inner">
-        <span>Leicester</span>
-        <span>
-          <a href={`tel:${PHONE_E164}`}>{PHONE_DISPLAY}</a>
-        </span>
-        <span>{HOURS_SHORT}</span>
+        <span className="topbar-location">Leicester</span>
+        <a className="topbar-phone" href={`tel:${PHONE_E164}`}>
+          {PHONE_DISPLAY}
+        </a>
+        <span className="topbar-hours">{HOURS_SHORT}</span>
       </div>
     </div>
   );

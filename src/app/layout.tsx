@@ -22,6 +22,10 @@ export const metadata: Metadata = {
       },
     ],
   },
+  icons: {
+    icon: [{ url: "/images/logo.png", type: "image/png" }],
+    apple: [{ url: "/images/logo.png", type: "image/png" }],
+  },
 };
 
 const structuredData = {
