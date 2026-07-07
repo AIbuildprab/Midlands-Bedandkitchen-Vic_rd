@@ -1,23 +1,24 @@
+const GOOGLE_REVIEWS_URL = "https://maps.app.goo.gl/1scTpk1e9vDS8do59";
+
 const reviews = [
   {
     quote:
-      "Brilliant from start to finish. They measured properly, built everything in their workshop, and the fit was spot on.",
-    author: "— Sarah M., Oadby",
+      "Great design service and advice was given. We went to many places and this was where we chose to buy our dream kitchen. The end finish and quality of kitchen was great — would definitely recommend this honest company.",
+    author: "— Shivam P., Google review",
   },
   {
     quote:
-      "Our kitchen looks like it came out of a showroom. The custom glass splashback was exactly the colour we wanted.",
-    author: "— James & Priya K., Leicester",
+      "Awesome kitchen design and fitted on time and best price. Very happy — thank you everyone at Midlands Bedrooms and Kitchens.",
+    author: "— Shiva K., Google review",
   },
   {
     quote:
-      "Walk-in wardrobe with LED lighting transformed our bedroom. Proper craftsmen, not a flatpack crew.",
-    author: "— David T., Loughborough",
+      "Great service and fitting, got exactly what I wanted. Was never rushed, we went through all the options and it was very competitive on price compared to other companies.",
+    author: "— John P., Google review",
   },
   {
-    quote:
-      "Free quote, no pushy sales, and they stuck to the timeline. WhatsApp made it easy to ask questions.",
-    author: "— Emma R., Market Harborough",
+    quote: "Great options and colour choice, fast service.",
+    author: "— Mezzy G., Google review",
   },
 ];
 
@@ -26,22 +27,23 @@ export function Reviews() {
     <section className="compact">
       <div className="eyebrow">Reviews</div>
       <h2>What our clients say</h2>
-      <div className="review-header">
-        <strong>4.9</strong> from <span>placeholder</span> Google reviews ·{" "}
-        <span className="placeholder-note">swap for real reviews</span>
-      </div>
       <div className="reviews">
         {reviews.map((review) => (
           <div key={review.author} className="review">
             <div className="stars">★★★★★</div>
             <em>&ldquo;{review.quote}&rdquo;</em>
-            <span>
-              {review.author}{" "}
-              <span className="placeholder-note">placeholder</span>
-            </span>
+            <span>{review.author}</span>
           </div>
         ))}
       </div>
+      <a
+        className="review-google-link"
+        href={GOOGLE_REVIEWS_URL}
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Read our reviews on Google →
+      </a>
     </section>
   );
 }

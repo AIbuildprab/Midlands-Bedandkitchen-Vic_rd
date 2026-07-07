@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import Image from "next/image";
 import type { CatalogFilter, ProductItem, SwatchItem } from "@/lib/catalog-data";
 
 type CatalogProps = {
@@ -156,11 +157,14 @@ export function Catalog({
                 data-category={product.category}
                 data-name={product.name}
               >
-                <a
-                  className="product-thumb"
-                  href="#contact"
-                  style={{ backgroundImage: `url('${product.image}')` }}
-                >
+                <a className="product-thumb" href="#contact">
+                  <Image
+                    src={product.image}
+                    alt={product.title}
+                    fill
+                    sizes="(max-width: 560px) 100vw, (max-width: 960px) 50vw, 33vw"
+                    style={{ objectFit: "cover" }}
+                  />
                   {product.badge ? (
                     <span className="product-badge">{product.badge}</span>
                   ) : null}

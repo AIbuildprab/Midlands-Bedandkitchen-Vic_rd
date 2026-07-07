@@ -1,11 +1,13 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import Image from "next/image";
 import { WhatsAppIcon } from "./WhatsAppIcon";
 import {
   galleryItems,
   whatsappUrl,
   type GalleryCategory,
+  type GalleryItem,
 } from "@/lib/gallery-data";
 
 type Filter = "all" | GalleryCategory;
@@ -21,6 +23,7 @@ const filters: { value: Filter; label: string }[] = [
 export function Gallery() {
   const [activeFilter, setActiveFilter] = useState<Filter>("all");
   const [sortMode, setSortMode] = useState<SortMode>("featured");
+  const [lightboxItem, setLightboxItem] = useState<GalleryItem | null>(null);
 
   const visibleItems = useMemo(() => {
     const filtered = galleryItems.filter(
@@ -39,10 +42,7 @@ export function Gallery() {
       <div className="eyebrow">Recent work</div>
       <h2>A look at recent projects</h2>
       <p style={{ marginBottom: "8px" }}>
-        <span className="placeholder-note">
-          Gallery uses placeholder stock images — swap for your real project
-          photos
-        </span>
+        Real projects, fitted by our team across the West Midlands.
       </p>
 
       <div
@@ -93,13 +93,20 @@ export function Gallery() {
             data-category={item.category}
             data-name={item.name}
           >
-            <div
+            <button
+              type="button"
               className="ph"
-              style={{
-                backgroundImage: `url('${item.image}')`,
-                ...item.imageStyle,
-              }}
-            />
+              aria-label={`View ${item.caption} full size`}
+              onClick={() => setLightboxItem(item)}
+            >
+              <Image
+                src={item.image}
+                alt={item.caption}
+                fill
+                sizes="(max-width: 760px) 100vw, 33vw"
+                style={{ objectFit: "cover" }}
+              />
+            </button>
             <div className="info">
               <figcaption>{item.caption}</figcaption>
               <span className="cat-tag">{item.tag}</span>
@@ -121,6 +128,45 @@ export function Gallery() {
           </figure>
         ))}
       </div>
+
+      {lightboxItem ? (
+        <div
+          className="lightbox"
+          role="dialog"
+          aria-modal="true"
+          aria-label={lightboxItem.caption}
+          onClick={() => setLightboxItem(null)}
+        >
+          <button
+            type="button"
+            className="lightbox-close"
+            aria-label="Close full-size photo"
+            onClick={() => setLightboxItem(null)}
+          >
+            ×
+          </button>
+          <div
+            className="lightbox-body"
+            onClick={(event) => event.stopPropagation()}
+          >
+            <Image
+              src={lightboxItem.image}
+              alt={lightboxItem.caption}
+              width={1200}
+              height={900}
+              sizes="90vw"
+              style={{
+                width: "auto",
+                height: "auto",
+                maxWidth: "90vw",
+                maxHeight: "82vh",
+                objectFit: "contain",
+              }}
+            />
+            <p className="lightbox-caption">{lightboxItem.caption}</p>
+          </div>
+        </div>
+      ) : null}
     </section>
   );
 }

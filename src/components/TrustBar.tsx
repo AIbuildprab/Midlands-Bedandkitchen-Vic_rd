@@ -2,13 +2,13 @@ export function TrustBar() {
   return (
     <div className="trust-bar">
       <div>
-        <strong>150+</strong>projects fitted
+        <strong>100%</strong>made to measure
       </div>
       <div>
-        <strong>100%</strong>built in-house
+        <strong>One team</strong>design to installation
       </div>
       <div>
-        <strong>15+</strong>years fitting in Leicester
+        <strong>Local</strong>West Bromwich workshop
       </div>
       <div>
         <strong>Free</strong>no-obligation quote

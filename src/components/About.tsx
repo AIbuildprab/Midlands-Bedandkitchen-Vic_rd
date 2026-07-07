@@ -4,13 +4,14 @@ export function About() {
       <div className="eyebrow">Who we are</div>
       <div className="about-block">
         <div>
-          <h2>A small team, built around getting it right</h2>
+          <h2>A local West Midlands specialist in fitted furniture</h2>
           <p>
-            We&apos;re based in Leicester, building bespoke wardrobes and
-            kitchens the way we&apos;d want ours built — measured properly, made
-            in our own workshop, and fitted with no shortcuts. Family-run and
-            focused on quality over volume.{" "}
-            <span className="placeholder-note">Add your founding story here</span>
+            Midlands Bedrooms and Kitchens is a fitted-furniture business based
+            in West Bromwich, serving homes across Birmingham and the West
+            Midlands. We manufacture kitchen and bedroom furniture to measure
+            and install it with our own joiners — no subcontracted fitting, no
+            one-size-fits-all units. Just quality craftsmanship, honest advice,
+            and furniture built to transform how your home works.
           </p>
         </div>
       </div>

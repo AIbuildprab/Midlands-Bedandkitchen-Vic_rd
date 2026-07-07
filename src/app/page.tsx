@@ -17,6 +17,7 @@ import { TopBar } from "@/components/TopBar";
 import { TrustBar } from "@/components/TrustBar";
 import { ValueProps } from "@/components/ValueProps";
 import { Wardrobes } from "@/components/Wardrobes";
+import { MobileCtaBar } from "@/components/MobileCtaBar";
 import { WhatsAppFloat } from "@/components/WhatsAppFloat";
 import { Workshop } from "@/components/Workshop";
 
@@ -54,6 +55,7 @@ export default function Home() {
       <CtaBand />
       <Footer />
       <WhatsAppFloat />
+      <MobileCtaBar />
     </>
   );
 }

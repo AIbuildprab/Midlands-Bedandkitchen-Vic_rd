@@ -42,7 +42,7 @@ export function Finishes() {
             sidebarTitle="Room"
             filters={storageFilters}
             countSuffix="solutions"
-            initialCount={6}
+            initialCount={9}
             showSort={false}
             showColumnToggle={false}
             variant="products"

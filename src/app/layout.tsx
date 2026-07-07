@@ -2,15 +2,24 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Midlands Bedrooms and Kitchens — Bespoke fitted wardrobes and kitchens",
+  title:
+    "Midlands Bedrooms and Kitchens — Bespoke fitted kitchens and bedrooms, West Midlands",
   description:
-    "Bespoke fitted wardrobes and kitchens built in our Leicester workshop. Free measure-up, no flatpack, custom glass splashbacks.",
+    "Bespoke fitted kitchens, fitted bedrooms, and joinery installation across the West Midlands. Made-to-measure furniture, professionally installed. Free quotes.",
   openGraph: {
     title: "Midlands Bedrooms and Kitchens",
     description:
-      "Bespoke fitted wardrobes and kitchens, built in our own workshop. Free consultation in Leicester.",
+      "Bespoke fitted kitchens and bedrooms, made to measure and professionally installed. Local West Midlands specialists — free design visit and quote.",
     type: "website",
     locale: "en_GB",
+    images: [
+      {
+        url: "/images/gmaps/kitchen-navy-handleless-island.jpg",
+        width: 1200,
+        height: 675,
+        alt: "Handleless navy fitted kitchen with oak-top island by Midlands Bedrooms and Kitchens",
+      },
+    ],
   },
 };
 
@@ -19,12 +28,21 @@ const structuredData = {
   "@type": "HomeAndConstructionBusiness",
   name: "Midlands Bedrooms and Kitchens",
   telephone: "+447312094979",
-  areaServed: "Leicester and surrounding towns",
+  areaServed: "West Midlands, UK",
+  description:
+    "Manufacture of kitchen furniture, joinery installation, fitted bedrooms, fitted kitchens, custom storage, and home interior solutions.",
   address: {
     "@type": "PostalAddress",
-    addressLocality: "Leicester",
+    streetAddress: "149 Spon Lane",
+    addressLocality: "West Bromwich",
+    addressRegion: "Birmingham",
+    postalCode: "B70 6AS",
     addressCountry: "GB",
   },
+  hasMap: "https://maps.app.goo.gl/1scTpk1e9vDS8do59",
+  openingHours: "Mo-Sa 09:00-18:00",
+  priceRange: "££",
+  image: "/images/gmaps/workshop-storefront.jpg",
 };
 
 export default function RootLayout({

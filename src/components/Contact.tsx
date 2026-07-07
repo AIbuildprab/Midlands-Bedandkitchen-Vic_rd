@@ -1,12 +1,12 @@
 import { QuoteForm } from "./QuoteForm";
 
 const areas = [
-  "Leicester",
-  "Loughborough",
-  "Market Harborough",
-  "Hinckley",
-  "Coalville",
-  "Melton Mowbray",
+  "West Bromwich",
+  "Birmingham",
+  "Dudley",
+  "Walsall",
+  "Wolverhampton",
+  "Solihull",
 ];
 
 export function Contact() {
@@ -15,10 +15,10 @@ export function Contact() {
       <div className="contact-wrap">
         <div>
           <div className="eyebrow">Get in touch</div>
-          <h2>Get a quote</h2>
+          <h2>Request a free quote or consultation</h2>
           <p>
-            Tell us a bit about your project and we&apos;ll get back to you —
-            usually same day via WhatsApp or phone.
+            Tell us a bit about your kitchen, bedroom, or joinery project and
+            we&apos;ll get back to you — usually same day via WhatsApp or phone.
           </p>
           <div className="contact-details">
             <p>
@@ -34,12 +34,11 @@ export function Contact() {
               Mon–Sat, by appointment
             </p>
             <p>
-              <strong>Workshop</strong>
+              <strong>Registered office</strong>
               <br />
-              <span className="placeholder-note">
-                [ Add full street address ]
-              </span>
-              , Leicester
+              149 Spon Lane, West Bromwich,
+              <br />
+              Birmingham, B70 6AS
             </p>
             <p>
               <strong>Areas we cover</strong>
@@ -51,9 +50,14 @@ export function Contact() {
                 </span>
               ))}
             </div>
-            <div className="map-placeholder">
-              [ Map placeholder — embed Google Maps when address confirmed ]
-            </div>
+            <iframe
+              className="map-embed"
+              title="Midlands Bedrooms and Kitchens — 149 Spon Lane, West Bromwich, B70 6AS"
+              src="https://www.google.com/maps?q=149+Spon+Lane,+West+Bromwich,+B70+6AS&output=embed"
+              allowFullScreen
+              loading="lazy"
+              referrerPolicy="strict-origin-when-cross-origin"
+            />
           </div>
         </div>
         <div>

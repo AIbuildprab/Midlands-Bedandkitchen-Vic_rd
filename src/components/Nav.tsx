@@ -3,8 +3,8 @@
 import { useState } from "react";
 
 const navLinks = [
-  { href: "#wardrobes", label: "Wardrobes" },
-  { href: "#kitchens", label: "Kitchens" },
+  { href: "#kitchens", label: "Fitted Kitchens" },
+  { href: "#wardrobes", label: "Fitted Bedrooms" },
   { href: "#finishes", label: "Finishes" },
   { href: "#gallery", label: "Gallery" },
   { href: "#contact", label: "Contact" },

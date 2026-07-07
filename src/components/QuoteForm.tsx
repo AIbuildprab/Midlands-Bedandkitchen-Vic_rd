@@ -61,10 +61,10 @@ export function QuoteForm() {
       </label>
       <select id="qf-project" name="project" defaultValue="">
         <option value="">Project type</option>
-        <option>Wardrobe</option>
-        <option>Kitchen</option>
-        <option>Bespoke storage</option>
-        <option>Other</option>
+        <option>Fitted kitchen</option>
+        <option>Fitted bedroom / wardrobes</option>
+        <option>Custom storage</option>
+        <option>Joinery / other</option>
       </select>
 
       <label className="visually-hidden" htmlFor="qf-details">

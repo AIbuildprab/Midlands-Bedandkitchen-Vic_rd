@@ -1,41 +1,45 @@
+import Image from "next/image";
+
 const workshopPhotos = [
   {
-    image:
-      "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=600&q=80",
-    label: "[ workshop photo 1 ]",
+    image: "/images/gmaps/workshop-storefront.jpg",
+    label: "Our West Bromwich workshop",
   },
   {
-    image:
-      "https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=600&q=80",
-    label: "[ workshop photo 2 ]",
+    image: "/images/gmaps/kitchen-grey-gloss-install.jpg",
+    label: "Kitchen installation in progress",
   },
   {
-    image:
-      "https://images.unsplash.com/photo-1565182999561-18fcd7a7559d?w=600&q=80",
-    label: "[ workshop photo 3 ]",
+    image: "/images/gmaps/wardrobe-white-led-interior.jpg",
+    label: "Fitted wardrobe interior, LED lighting",
   },
 ];
 
 export function Workshop() {
   return (
-    <section>
-      <div className="eyebrow">Made in-house</div>
-      <h2>Made in our workshop, not bought in flatpack</h2>
-      <p>
-        Everything we fit is designed and built in-house. That means tighter
-        tolerances, better finishes, and furniture that&apos;s actually made for
-        your room, not a standard size squeezed into it.
-      </p>
-      <div className="workshop-grid">
-        {workshopPhotos.map((photo) => (
-          <div
-            key={photo.label}
-            className="photo"
-            style={{ backgroundImage: `url('${photo.image}')` }}
-          >
-            {photo.label}
-          </div>
-        ))}
+    <section className="workshop-section">
+      <div className="workshop-inner">
+        <div className="eyebrow">Made to measure</div>
+        <h2>Manufactured in-house, not bought in flatpack</h2>
+        <p>
+          We manufacture the kitchen and bedroom furniture we fit. That means
+          tighter tolerances, better finishes, and furniture that&apos;s
+          actually made for your room — not a standard size squeezed into it.
+        </p>
+        <div className="workshop-grid">
+          {workshopPhotos.map((photo) => (
+            <div key={photo.label} className="photo">
+              <Image
+                src={photo.image}
+                alt={photo.label}
+                fill
+                sizes="(max-width: 760px) 100vw, 33vw"
+                style={{ objectFit: "cover" }}
+              />
+              <span className="photo-label">{photo.label}</span>
+            </div>
+          ))}
+        </div>
       </div>
     </section>
   );

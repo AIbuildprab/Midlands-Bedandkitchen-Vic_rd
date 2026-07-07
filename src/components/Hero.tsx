@@ -1,34 +1,45 @@
+import Image from "next/image";
+
 export function Hero() {
   return (
-    <section className="hero">
-      <span className="hero-badge">Leicester workshop · Bespoke only</span>
-      <div
-        className="photo bracketed"
-        style={{
-          backgroundImage:
-            "url('https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=1200&q=80')",
-        }}
-      >
+    <section className="hero hero-split">
+      <div className="hero-copy">
+        <span className="hero-badge">
+          West Midlands · Fitted furniture specialists
+        </span>
+        <h1>
+          Bespoke fitted kitchens and bedrooms, made to measure and
+          professionally installed.
+        </h1>
+        <p>
+          Midlands Bedrooms and Kitchens designs, manufactures, and installs
+          custom kitchen and bedroom furniture across the West Midlands.
+          Precise joinery, quality materials, and a finish built around your
+          home.
+        </p>
+        <div className="cta-row">
+          <a className="cta" href="#contact">
+            Request a free quote
+          </a>
+          <a className="cta-secondary" href="#gallery">
+            View recent work
+          </a>
+        </div>
+        <p className="hero-phone">
+          or call <a href="tel:+447312094979">073 1209 4979</a>
+        </p>
+      </div>
+      <div className="photo bracketed">
+        <Image
+          src="/images/gmaps/kitchen-navy-handleless-island.jpg"
+          alt="Handleless navy fitted kitchen with oak-top island, fitted by Midlands Bedrooms and Kitchens"
+          fill
+          priority
+          sizes="(max-width: 860px) 100vw, 50vw"
+          style={{ objectFit: "cover" }}
+        />
         <span className="bl" />
         <span className="br" />
-        <span className="ph-label">
-          [ placeholder — replace with your hero project photo ]
-        </span>
-      </div>
-      <h1>
-        Bespoke fitted wardrobes and kitchens, built in our own workshop.
-      </h1>
-      <p style={{ marginLeft: "auto", marginRight: "auto" }}>
-        No flatpack. No outsourcing. Just made-to-measure furniture, designed
-        for your space and fitted right the first time.
-      </p>
-      <div className="cta-row">
-        <a className="cta" href="#contact">
-          Book a free consultation
-        </a>
-        <a className="cta-secondary" href="#gallery">
-          View recent work
-        </a>
       </div>
     </section>
   );

@@ -1,23 +1,23 @@
 const valueProps = [
   {
     icon: "01",
-    title: "Workshop-built",
-    text: "Designed and made in our own workshop, not bought in flatpack.",
+    title: "Made to measure",
+    text: "Every kitchen and bedroom is manufactured to your exact measurements — never off-the-shelf.",
   },
   {
     icon: "02",
-    title: "Free measure-up",
-    text: "We come to you, measure properly, and quote with no obligation.",
+    title: "Free design visit",
+    text: "We come to you, survey the space properly, and quote with no obligation.",
   },
   {
     icon: "03",
-    title: "5-year guarantee",
-    text: "Placeholder — confirm your actual warranty terms before launch.",
+    title: "Professional installation",
+    text: "Qualified joiners handle the full fit — cabinetry, worktops, and finishing details.",
   },
   {
     icon: "04",
-    title: "Local coverage",
-    text: "Leicester, Loughborough, Market Harborough & surrounding towns.",
+    title: "Local expertise",
+    text: "Based in West Bromwich, serving Birmingham and the wider West Midlands.",
   },
 ];
 

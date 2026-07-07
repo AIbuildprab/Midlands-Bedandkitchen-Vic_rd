@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { Catalog, CatalogBlock } from "./Catalog";
 import {
   wardrobeFilters,
@@ -9,14 +10,14 @@ export function Wardrobes() {
     <section id="wardrobes" className="compact">
       <div className="split-section">
         <div>
-          <div className="eyebrow">Wardrobes</div>
-          <h2>Built to fit the room, not the other way around</h2>
+          <div className="eyebrow">Fitted bedrooms</div>
+          <h2>Fitted wardrobes and bedrooms, built around your room</h2>
           <p>
-            Every wardrobe we build starts with a proper measure-up, not a
+            Every fitted bedroom starts with a proper site survey, not a
             catalogue size. Sliding mirror doors to open up a small room,
             shaker-style doors for a classic look, or a full walk-in system with
             shelving, drawers, and hanging space laid out exactly how you need
-            it.
+            it — all made to measure and installed by our own joiners.
           </p>
           <div
             className="grid3 features"
@@ -31,16 +32,16 @@ export function Wardrobes() {
             </div>
           </div>
         </div>
-        <div
-          className="split-photo bracketed"
-          style={{
-            backgroundImage:
-              "url('https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=800&q=80')",
-          }}
-        >
+        <div className="split-photo bracketed">
+          <Image
+            src="/images/gmaps/bedroom-grey-shaker-fitted.jpg"
+            alt="Grey shaker fitted bedroom with wardrobes, overbed storage and dressing table"
+            fill
+            sizes="(max-width: 760px) 100vw, 50vw"
+            style={{ objectFit: "cover" }}
+          />
           <span className="bl" />
           <span className="br" />
-          <span className="ph-label">[ placeholder photo ]</span>
         </div>
       </div>
 
@@ -48,7 +49,7 @@ export function Wardrobes() {
         id="wardrobe-styles"
         breadcrumb={{ parent: "Wardrobes", current: "Styles" }}
         title="Browse wardrobe styles"
-        intro="Every style is made to measure in our Leicester workshop — pick a starting point, then we tailor layout, finishes and internals to your room."
+        intro="Every style is made to measure by our West Midlands team — pick a starting point, then we tailor layout, finishes and internals to your room."
       >
         <Catalog
           id="wardrobes"
@@ -56,7 +57,7 @@ export function Wardrobes() {
           sidebarTitle="Categories"
           filters={wardrobeFilters}
           countSuffix="styles"
-          initialCount={12}
+          initialCount={13}
           sidebarNote="Prices on enquiry — every job is bespoke"
           variant="products"
           products={wardrobeProducts}

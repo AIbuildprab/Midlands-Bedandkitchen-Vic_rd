@@ -35,117 +35,122 @@ export const wardrobeFilters: CatalogFilter[] = [
 export const wardrobeProducts: ProductItem[] = [
   {
     category: "sliding",
-    name: "Horizon sliding",
+    name: "Oak & mirror sliding",
     tag: "Sliding door",
-    title: "Horizon sliding",
+    title: "Oak & mirror sliding",
     description:
-      "Full-height sliding panels with soft-close track — ideal for tight bedroom layouts.",
-    image:
-      "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=600&q=80",
+      "Full-height oak-effect sliding panels with mirror inserts and soft-close track.",
+    image: "/images/gmaps/wardrobes-oak-mirror-sliding.jpg",
     badge: "Popular",
   },
   {
     category: "mirrored",
-    name: "Reflection mirrored",
+    name: "Full mirror sliding",
     tag: "Mirrored",
-    title: "Reflection mirrored",
+    title: "Full mirror sliding",
     description: "Floor-to-ceiling mirror doors that visually double the room.",
-    image:
-      "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=600&q=80",
+    image: "/images/gmaps/wardrobes-mirror-sliding.jpg",
   },
   {
     category: "shaker",
-    name: "Classic shaker",
+    name: "Grey shaker suite",
     tag: "Shaker",
-    title: "Classic shaker",
+    title: "Grey shaker suite",
     description:
-      "Painted or woodgrain shaker fronts with tailored internal layouts.",
-    image:
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600&q=80",
+      "Full fitted bedroom — wardrobes, overbed storage and dressing table with lit mirror.",
+    image: "/images/gmaps/bedroom-grey-shaker-fitted.jpg",
   },
   {
     category: "walkin",
-    name: "Studio walk-in",
+    name: "Walk-in with glass display",
     tag: "Walk-in",
-    title: "Studio walk-in",
+    title: "Walk-in with glass display",
     description:
-      "Open dressing room with LED shelving, drawers and hanging zones.",
-    image:
-      "https://images.unsplash.com/photo-1631889992176-5fa8e4c846fe?w=600&q=80",
+      "Corner walk-in with LED shelving, hanging zones and glazed display unit.",
+    image: "/images/gmaps/walk-in-wardrobe-led-glass.jpg",
     badge: "LED standard",
   },
   {
     category: "shaker",
-    name: "Sage shaker suite",
+    name: "Cream suite with desk nook",
     tag: "Shaker",
-    title: "Sage shaker suite",
+    title: "Cream suite with desk nook",
     description:
-      "Soft painted finish with mixed hanging, shelves and shoe storage.",
-    image:
-      "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=600&q=80",
+      "Cream fitted wardrobes with a built-in desk and top-box storage.",
+    image: "/images/gmaps/wardrobes-cream-desk-nook.jpg",
   },
   {
     category: "alcove",
-    name: "Alcove fitted",
+    name: "Navy loft fitted",
     tag: "Alcove & loft",
-    title: "Alcove fitted",
-    description: "Box-in awkward chimney breasts and eaves with usable storage.",
-    image:
-      "https://images.unsplash.com/photo-1595428774223-ef52624120b2?w=600&q=80",
-  },
-  {
-    category: "sliding",
-    name: "Dual-tone sliding",
-    tag: "Sliding door",
-    title: "Dual-tone sliding",
-    description: "Contrasting panel colours with integrated top storage.",
-    image:
-      "https://images.unsplash.com/photo-1618220179428-22790b461013?w=600&q=80",
+    title: "Navy loft fitted",
+    description:
+      "Angled navy cabinetry with brass handles, following the roof line.",
+    image: "/images/gmaps/wardrobes-navy-loft.jpg",
   },
   {
     category: "walkin",
-    name: "Corner walk-in",
+    name: "LED fitted interior",
     tag: "Walk-in",
-    title: "Corner walk-in",
-    description: "L-shaped internal layout making use of dead corner space.",
-    image:
-      "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=600&q=80",
-  },
-  {
-    category: "mirrored",
-    name: "Bronze mirror",
-    tag: "Mirrored",
-    title: "Bronze mirror",
-    description: "Tinted mirror doors with brushed metal trim detail.",
-    image:
-      "https://images.unsplash.com/photo-1615529328331-f8917597711f?w=600&q=80",
+    title: "LED fitted interior",
+    description:
+      "Open shelving, drawers and hanging space with LED strip lighting throughout.",
+    image: "/images/gmaps/wardrobe-white-led-interior.jpg",
   },
   {
     category: "shaker",
-    name: "Oak grain shaker",
+    name: "Light oak dressing suite",
     tag: "Shaker",
-    title: "Oak grain shaker",
-    description: "Warm woodgrain fronts with soft-close hinges throughout.",
-    image:
-      "https://images.unsplash.com/photo-1616137462111-b2e7f9578618?w=600&q=80",
+    title: "Light oak dressing suite",
+    description:
+      "Light oak woodgrain fronts with a lit dressing nook and drawers.",
+    image: "/images/gmaps/wardrobes-light-oak-dressing.jpg",
   },
   {
     category: "alcove",
-    name: "Loft eaves",
+    name: "Wall-to-wall interior",
     tag: "Alcove & loft",
-    title: "Loft eaves",
-    description: "Angled cabinetry following roof lines in loft conversions.",
-    image:
-      "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=600&q=80",
+    title: "Wall-to-wall interior",
+    description:
+      "Made-to-measure internal layout with shelving, hanging and drawer banks.",
+    image: "/images/gmaps/wardrobe-white-interior-drawers.jpg",
+  },
+  {
+    category: "alcove",
+    name: "Navy eaves wardrobes",
+    tag: "Alcove & loft",
+    title: "Navy eaves wardrobes",
+    description:
+      "Navy doors with gold handles, shaped to the sloping ceiling.",
+    image: "/images/gmaps/wardrobes-navy-eaves-gold.jpg",
+    badge: "New",
+  },
+  {
+    category: "walkin",
+    name: "Corner dressing room",
+    tag: "Walk-in",
+    title: "Corner dressing room",
+    description:
+      "Wrap-around wardrobe doors forming a walk-in corner dressing area.",
+    image: "/images/gmaps/walk-in-corner-wardrobes.jpg",
   },
   {
     category: "sliding",
-    name: "Minimal flush",
+    name: "Panelled mirror sliding",
     tag: "Sliding door",
-    title: "Minimal flush",
-    description: "Handleless sliding doors with push-to-open internals.",
-    image:
-      "https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=600&q=80",
+    title: "Panelled mirror sliding",
+    description:
+      "Black-framed panelled sliders with central mirror doors.",
+    image: "/images/gmaps/wardrobes-shoji-mirror-sliding.jpg",
+  },
+  {
+    category: "walkin",
+    name: "LED open wardrobe wall",
+    tag: "Walk-in",
+    title: "LED open wardrobe wall",
+    description:
+      "Open hanging, shelving and drawers with LED lighting on every bay.",
+    image: "/images/gmaps/walk-in-led-shelving-drawers.jpg",
   },
 ];
 
@@ -160,88 +165,84 @@ export const kitchenFilters: CatalogFilter[] = [
 export const kitchenProducts: ProductItem[] = [
   {
     category: "handleless",
-    name: "Slate handleless",
+    name: "Grey gloss handleless",
     tag: "Handleless",
-    title: "Slate handleless",
+    title: "Grey gloss handleless",
     description:
-      "Matte grey gloss with integrated J-pull and full appliance bank.",
-    image:
-      "https://images.unsplash.com/photo-1556911220-bff31c812dba?w=600&q=80",
+      "Grey gloss fronts with marble-effect worktops and full appliance bank.",
+    image: "/images/gmaps/kitchen-grey-gloss-finished.jpg",
     badge: "Popular",
   },
   {
     category: "shaker",
-    name: "Heritage shaker",
+    name: "Navy shaker",
     tag: "Shaker",
-    title: "Heritage shaker",
+    title: "Navy shaker",
     description:
-      "Classic framed doors with quartz worktop and Belfast sink option.",
-    image:
-      "https://images.unsplash.com/photo-1600489000022-208129279abb?w=600&q=80",
+      "Navy shaker doors with brass hardware and herringbone flooring.",
+    image: "/images/gmaps/kitchen-navy-shaker-herringbone.jpg",
   },
   {
-    category: "splashback",
-    name: "Azure glass",
-    tag: "Glass splashback",
-    title: "Azure glass",
-    description: "Custom coloured glass splashback matched to door colour.",
-    image:
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&q=80",
-    badge: "Custom glass",
+    category: "shaker",
+    name: "Navy & cream shaker",
+    tag: "Shaker",
+    title: "Navy & cream shaker",
+    description:
+      "Two-tone shaker with marble worktops and island seating.",
+    image: "/images/gmaps/kitchen-navy-cream-shaker-island.jpg",
   },
   {
     category: "island",
-    name: "Central island",
+    name: "Navy island, oak top",
     tag: "Island",
-    title: "Central island",
-    description: "Seating overhang, prep sink and concealed bin storage.",
-    image:
-      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?w=600&q=80",
+    title: "Navy island, oak top",
+    description:
+      "Handleless navy kitchen with a full-length oak-top island.",
+    image: "/images/gmaps/kitchen-navy-handleless-island.jpg",
   },
   {
     category: "handleless",
     name: "White gloss line",
     tag: "Handleless",
     title: "White gloss line",
-    description: "High-gloss white with LED pelmet lighting.",
-    image:
-      "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&q=80",
-  },
-  {
-    category: "shaker",
-    name: "Sage in-frame",
-    tag: "Shaker",
-    title: "Sage in-frame",
-    description: "Painted in-frame shaker with brass hardware accents.",
-    image:
-      "https://images.unsplash.com/photo-1565538810643-b5bdb714032a?w=600&q=80",
-  },
-  {
-    category: "splashback",
-    name: "Violet glass",
-    tag: "Glass splashback",
-    title: "Violet glass",
-    description: "Statement colour splashback behind hob and sink runs.",
-    image:
-      "https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=600&q=80",
-  },
-  {
-    category: "island",
-    name: "Compact galley",
-    tag: "Island",
-    title: "Compact galley",
-    description: "Space-efficient layout for terraced homes and flats.",
-    image:
-      "https://images.unsplash.com/photo-1556909177-f6e7ad7d3136?w=600&q=80",
+    description: "High-gloss white with integrated double ovens and skylight.",
+    image: "/images/gmaps/kitchen-white-gloss-skylight.jpg",
   },
   {
     category: "handleless",
-    name: "Graphite matte",
+    name: "Cashmere gloss, LED",
     tag: "Handleless",
-    title: "Graphite matte",
-    description: "Soft-touch matte fronts with oak open shelving detail.",
-    image:
-      "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=600&q=80",
+    title: "Cashmere gloss, LED",
+    description:
+      "Cashmere gloss fronts with LED worktop lighting and marble splashback.",
+    image: "/images/gmaps/kitchen-cashmere-gloss-led.jpg",
+  },
+  {
+    category: "island",
+    name: "Grey gloss galley",
+    tag: "Island",
+    title: "Grey gloss galley",
+    description: "Space-efficient grey gloss layout with quartz worktops.",
+    image: "/images/gmaps/kitchen-grey-gloss-marble.jpg",
+  },
+  {
+    category: "island",
+    name: "Open-plan quartz island",
+    tag: "Island",
+    title: "Open-plan quartz island",
+    description:
+      "Large open-plan layout with gold-veined quartz island and seating for four.",
+    image: "/images/gmaps/kitchen-openplan-island-quartz.jpg",
+    badge: "New",
+  },
+  {
+    category: "island",
+    name: "Navy island, oak shelving",
+    tag: "Island",
+    title: "Navy island, oak shelving",
+    description:
+      "Navy island with solid oak worktop, brass tap and open oak shelf end.",
+    image: "/images/gmaps/kitchen-navy-island-oak-shelves.jpg",
   },
 ];
 
@@ -375,9 +376,8 @@ export const storageProducts: ProductItem[] = [
     tag: "Living",
     title: "Media wall",
     description:
-      "TV unit with concealed cabling, shelving and optional fireplace surround.",
-    image:
-      "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600&q=80",
+      "TV wall with integrated fireplace, concealed cabling and LED lighting.",
+    image: "/images/gmaps/media-wall-fireplace.jpg",
   },
   {
     category: "hall",
@@ -385,9 +385,36 @@ export const storageProducts: ProductItem[] = [
     tag: "Hall & stairs",
     title: "Under-stairs",
     description:
-      "Pull-out drawers and hanging for coats, shoes and utilities.",
-    image:
-      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&q=80",
+      "Made-to-measure cupboards following the stair line — coats, shoes and utilities.",
+    image: "/images/gmaps/under-stairs-storage.jpg",
+  },
+  {
+    category: "hall",
+    name: "Under-stairs cupboards",
+    tag: "Hall & stairs",
+    title: "Under-stairs cupboards",
+    description:
+      "Full bank of hallway cupboards fitted under the staircase, cut to the string line.",
+    image: "/images/gmaps/under-stairs-cupboards-hallway.jpg",
+    badge: "New",
+  },
+  {
+    category: "hall",
+    name: "Angled stair doors",
+    tag: "Hall & stairs",
+    title: "Angled stair doors",
+    description:
+      "Push-open angled doors that track the staircase exactly — no wasted space.",
+    image: "/images/gmaps/under-stairs-angled-doors.jpg",
+  },
+  {
+    category: "hall",
+    name: "Loft eaves storage",
+    tag: "Hall & stairs",
+    title: "Loft eaves storage",
+    description:
+      "Shelving, hanging and drawers built into sloping loft eaves.",
+    image: "/images/gmaps/loft-eaves-storage-dark-trim.jpg",
   },
   {
     category: "office",
@@ -395,35 +422,33 @@ export const storageProducts: ProductItem[] = [
     tag: "Home office",
     title: "Built-in desk",
     description:
-      "Floating desk with overhead cupboards and cable management.",
-    image:
-      "https://images.unsplash.com/photo-1595428774223-ef52624120b2?w=600&q=80",
+      "Corner desk with drawer banks and wardrobe storage for work-from-home.",
+    image: "/images/gmaps/home-office-fitted.jpg",
   },
   {
     category: "living",
-    name: "Alcove shelving",
+    name: "Oak media nook",
     tag: "Living",
-    title: "Alcove shelving",
-    description: "Floor-to-ceiling units flanking chimney breasts.",
-    image:
-      "https://images.unsplash.com/photo-1618220179428-22790b461013?w=600&q=80",
+    title: "Oak media nook",
+    description: "Oak-lined display nook framed with shaker cabinets.",
+    image: "/images/gmaps/media-nook-oak-shaker.jpg",
   },
   {
-    category: "hall",
-    name: "Boot room",
-    tag: "Hall & stairs",
-    title: "Boot room",
-    description: "Bench seating, hooks and cubbies for muddy boots and bags.",
-    image:
-      "https://images.unsplash.com/photo-1600607687644-c7171b42498f?w=600&q=80",
+    category: "living",
+    name: "Commercial joinery",
+    tag: "Living",
+    title: "Commercial joinery",
+    description:
+      "Bars, counters and front-of-house joinery for commercial spaces.",
+    image: "/images/gmaps/joinery-commercial-bar.jpg",
   },
   {
-    category: "office",
-    name: "Library wall",
-    tag: "Home office",
-    title: "Library wall",
-    description: "Open shelving with ladder rail for tall book collections.",
-    image:
-      "https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=600&q=80",
+    category: "living",
+    name: "Retail shelving",
+    tag: "Living",
+    title: "Retail LED shelving",
+    description:
+      "LED-lit display shelving with lockable drawers for retail units.",
+    image: "/images/gmaps/joinery-retail-shelving.jpg",
   },
 ];
