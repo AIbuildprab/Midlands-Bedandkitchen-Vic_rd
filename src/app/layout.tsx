@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import { MAP_URL, OPENING_HOURS_SCHEMA, PHONE_E164 } from "@/lib/site-contact";
+import { getSiteUrl } from "@/lib/site-url";
 
 export const metadata: Metadata = {
+  metadataBase: new URL(getSiteUrl()),
   title:
     "Midlands Bedrooms and Kitchens — Bespoke fitted kitchens and bedrooms, Leicester",
   description:

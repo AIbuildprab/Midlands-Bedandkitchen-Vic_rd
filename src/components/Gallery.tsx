@@ -117,7 +117,7 @@ export function Gallery() {
                 rel="noopener noreferrer"
               >
                 <span className="icon-circle">
-                  <WhatsAppIcon />
+                  <WhatsAppIcon variant="brand" />
                 </span>
                 <span className="label">
                   <span className="small">Ask on</span>

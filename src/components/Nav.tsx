@@ -5,6 +5,7 @@ import { useEffect, useState } from "react";
 import { whatsappUrl } from "@/lib/gallery-data";
 import { PHONE_E164 } from "@/lib/site-contact";
 import { LogoWordmark } from "./LogoWordmark";
+import { WhatsAppIcon } from "./WhatsAppIcon";
 
 const navLinks = [
   { href: "#kitchens", label: "Fitted Kitchens" },
@@ -91,8 +92,9 @@ export function Nav() {
               target="_blank"
               rel="noopener noreferrer"
               onClick={closeMenu}
+              aria-label="WhatsApp us"
             >
-              WhatsApp
+              <WhatsAppIcon />
             </a>
           </div>
         </div>
