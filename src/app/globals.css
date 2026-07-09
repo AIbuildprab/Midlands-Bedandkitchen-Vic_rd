@@ -669,7 +669,7 @@ section.compact { padding-top: 56px; padding-bottom: 56px; }
 .hero-phone a:hover { color: var(--brand-accent-hover); }
 @media (max-width: 860px) {
   .hero.hero-split { grid-template-columns: 1fr; gap: 32px; }
-  .hero.hero-split .photo { height: 300px; order: -1; }
+  .hero.hero-split .photo { height: min(68vw, 380px); order: -1; }
 }
 
 /* next/image containers */
@@ -941,7 +941,7 @@ section.compact { padding-top: 56px; padding-bottom: 56px; }
     gap: 24px;
   }
   .hero.hero-split .photo {
-    height: min(58vw, 320px);
+    height: min(75vw, 420px);
     margin-left: calc(-1 * var(--page-gutter));
     margin-right: calc(-1 * var(--page-gutter));
     width: calc(100% + (2 * var(--page-gutter)));
@@ -1007,6 +1007,49 @@ section.compact { padding-top: 56px; padding-bottom: 56px; }
     letter-spacing: 0.22em;
   }
   footer .footer-brand .logo-rule { height: 1.5px; }
+
+  /* Mobile image visibility — taller, edge-to-edge where it helps */
+  .card-img {
+    height: min(56vw, 260px);
+  }
+
+  .split-section {
+    gap: 28px;
+  }
+  .split-section .split-photo {
+    order: -1;
+    height: min(72vw, 400px);
+    margin-left: calc(-1 * var(--page-gutter));
+    margin-right: calc(-1 * var(--page-gutter));
+    width: calc(100% + (2 * var(--page-gutter)));
+    border-radius: 0;
+  }
+  .split-section .split-photo .bl,
+  .split-section .split-photo .br {
+    display: none;
+  }
+
+  .workshop-section .workshop-grid {
+    margin-left: calc(-1 * var(--page-gutter));
+    margin-right: calc(-1 * var(--page-gutter));
+    gap: 10px;
+  }
+  .workshop-section .workshop-grid .photo {
+    height: min(64vw, 320px);
+    border-radius: 0;
+  }
+
+  .gallery-grid .ph {
+    height: min(72vw, 340px);
+  }
+
+  .review-image {
+    height: min(58vw, 280px);
+  }
+
+  .product-thumb {
+    height: min(58vw, 280px);
+  }
 }
 
 @media (max-width: 560px) {
@@ -1018,4 +1061,14 @@ section.compact { padding-top: 56px; padding-bottom: 56px; }
   }
   nav .logo-line-secondary { letter-spacing: 0.14em; }
   .site-nav .logo-line-secondary { letter-spacing: 0.14em; }
+
+  .card-img {
+    height: min(62vw, 280px);
+  }
+  .gallery-grid .ph {
+    height: min(78vw, 360px);
+  }
+  .product-thumb {
+    height: min(68vw, 320px);
+  }
 }
