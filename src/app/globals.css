@@ -1072,3 +1072,76 @@ section.compact { padding-top: 56px; padding-bottom: 56px; }
     height: min(68vw, 320px);
   }
 }
+
+/* Hold page */
+.hold-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 20px;
+  background: linear-gradient(160deg, #1A3050 0%, var(--brand) 55%, var(--brand-hover) 100%);
+}
+.hold-card {
+  width: 100%;
+  max-width: 480px;
+  padding: 40px 32px 36px;
+  text-align: center;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: 0 20px 60px rgba(14, 29, 46, 0.2);
+}
+.hold-logo {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 28px;
+}
+.hold-logo .logo-line-primary {
+  color: var(--brand-accent);
+}
+.hold-logo .logo-line-secondary {
+  color: var(--ink);
+}
+.hold-logo .logo-divider,
+.hold-logo .logo-rule {
+  background: var(--line);
+}
+.hold-card h1 {
+  font-size: clamp(26px, 5vw, 34px);
+  margin-bottom: 16px;
+  max-width: none;
+}
+.hold-card > p {
+  margin: 0 auto 24px;
+  font-size: 15px;
+  line-height: 1.65;
+}
+.hold-cta {
+  display: inline-block;
+  margin-bottom: 18px;
+}
+.hold-phone {
+  margin: 0 auto !important;
+  font-size: 14px;
+}
+.hold-phone a {
+  color: var(--brand-accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+.hold-phone a:hover {
+  color: var(--brand-accent-hover);
+}
+.hold-page .wa-float {
+  display: flex;
+}
+@media (max-width: 760px) {
+  .hold-page .wa-float {
+    display: flex;
+    bottom: calc(24px + env(safe-area-inset-bottom));
+  }
+  body:has(.hold-page) {
+    padding-bottom: 0;
+  }
+}
